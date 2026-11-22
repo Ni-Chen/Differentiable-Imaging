@@ -16,6 +16,7 @@
 |   |-- _config.yml
 |   |-- Gemfile
 |   `-- img/
+|-- figures/               # 已并入 E:/work/research/figures（2026-11-09）：TikZ 示意图（def.tex、img/ 图标、doi_coi 等）在 latex/，3D 装置图和 Blender 出图脚本在 setups/（说明见 setups/README.md）
 |-- script/                # 网站维护脚本（非算法代码）
 |   |-- setting
 |   |-- run
